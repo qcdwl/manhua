@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "product": "欧阳漫画",
+  "version": "1.3.3",
+  "maintainer": {
+    "github": "https://github.com/qcdwl",
+    "contact_wechat": "mechodd"
+  },
+  "release_url": "https://github.com/qcdwl/manhua/releases/tag/v1.3.3",
+  "authenticode": {
+    "status": "unsigned",
+    "note": "HTTPS and SHA256 do not replace publisher code signing."
+  },
+  "artifacts": [
+    {
+      "name": "Ouyang-Manhua-1.3.3-Portable.zip",
+      "size_bytes": 162499683,
+      "sha256": "e744720679a3896626c37598eda72969718b6d28eadc06d3cce43308c83d208e",
+      "primary_url": "https://downloads.xylos.cn/downloads/Ouyang-Manhua-1.3.3-Portable.zip",
+      "github_url": "https://github.com/qcdwl/manhua/releases/download/v1.3.3/Ouyang-Manhua-1.3.3-Portable.zip"
+    },
+    {
+      "name": "Ouyang-Manhua-Setup-1.3.3.exe",
+      "size_bytes": 121537443,
+      "sha256": "7a0edce2c1e62f8e4b70985037fdca7a90bb795b6e0efb319ce4e08263853378",
+      "primary_url": "https://downloads.xylos.cn/downloads/Ouyang-Manhua-Setup-1.3.3.exe",
+      "github_url": "https://github.com/qcdwl/manhua/releases/download/v1.3.3/Ouyang-Manhua-Setup-1.3.3.exe"
+    }
+  ],
+  "client_source": "https://github.com/qcdwl/manhua/tree/main/desktop",
+  "limitations": [
+    "Hashes identify the v1.3.3 GitHub Release assets; verify the downloaded mirror file against these values.",
+    "No independent malware-audit or platform approval is claimed."
+  ]
+}
