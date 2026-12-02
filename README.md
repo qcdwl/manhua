@@ -63,8 +63,6 @@ Windows 10 / 11（64 位） · v1.3.3 · 需要联网
 
 ## 📥 下载与安装
 
-**下载前核验：** 当前 v1.3.3 **未进行 Windows 代码签名**。[发布者与核验说明](SECURITY.md) · [SHA-256 校验文件](downloads/v1.3.3/SHA256SUMS.txt) · [版本文件清单](downloads/v1.3.3/release-manifest.json) · [客户端源码](https://github.com/qcdwl/manhua/tree/main/desktop)。请核对后自行确认安装。
-
 | 系统 | 版本 | 下载入口 |
 | --- | --- | --- |
 | Windows 10 / 11（64 位） | 安装版 | **[下载 Windows 安装包](https://downloads.xylos.cn/downloads/Ouyang-Manhua-Setup-1.3.3.exe)** |
@@ -75,11 +73,11 @@ Windows 10 / 11（64 位） · v1.3.3 · 需要联网
 v1.3.3：优化软件细节，提升系统稳定性。默认以 **80%** 显示页面，按 **Ctrl+0** 恢复默认缩放。
 
 1. 完全退出正在运行的软件。
-2. 核对版本及 SHA-256 后，安装版：双击安装包，按提示安装；不希望安装后启动时，取消向导中的运行选项，再由你决定何时打开 **欧阳漫画**。
+2. 安装版：双击安装包，按安装向导提示操作，完成后打开 **欧阳漫画**。
 3. 免安装版：将 ZIP **完整解压**到固定文件夹，运行其中的 **欧阳漫画.exe**，保留同目录的全部文件。
 4. 注册或登录账号，按教程完成 API 配置后开始制作。
 
-可前往 [Releases 发布页](https://github.com/qcdwl/manhua/releases) 查看版本及附件。GitHub 自动提供的 `Source code` 压缩包不包含可运行软件。
+版本与文件信息：[发布记录](https://github.com/qcdwl/manhua/releases) · [软件信息](SECURITY.md) · [SHA-256 校验文件](downloads/v1.3.3/SHA256SUMS.txt) · [文件清单](downloads/v1.3.3/release-manifest.json)。GitHub 自动提供的 `Source code` 压缩包不包含可运行软件。
 
 ## 🚀 快速开始
 

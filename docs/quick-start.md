@@ -4,13 +4,11 @@
 
 ## 1. 下载并登录
 
-下载前请查看[软件来源与签名状态](../SECURITY.md)，并与[SHA-256 清单](../downloads/v1.3.3/SHA256SUMS.txt)核对。v1.3.3 未进行 Windows 代码签名；核验后由使用者确认是否安装或运行。安装结束不希望启动时，请取消向导中的运行选项。
-
 从 [Windows 安装包](https://downloads.xylos.cn/downloads/Ouyang-Manhua-Setup-1.3.3.exe) 或 [Windows 免安装包](https://downloads.xylos.cn/downloads/Ouyang-Manhua-1.3.3-Portable.zip) 下载软件。退出正在运行的软件后安装，或完整解压 ZIP 后运行其中的 **欧阳漫画.exe**。
 
 主下载入口使用独立服务器，无需登录网盘。无法下载时可使用 GitHub 备用入口：[安装版](https://github.com/qcdwl/manhua/releases/download/v1.3.3/Ouyang-Manhua-Setup-1.3.3.exe) · [免安装版](https://github.com/qcdwl/manhua/releases/download/v1.3.3/Ouyang-Manhua-1.3.3-Portable.zip)。
 
-可在 [Releases 发布页](https://github.com/qcdwl/manhua/releases) 查看全部附件。
+可在 [Releases 发布页](https://github.com/qcdwl/manhua/releases) 查看全部附件。文件校验信息见 [SHA-256 清单](../downloads/v1.3.3/SHA256SUMS.txt)。
 
 新版默认缩放为 **80%**；按 **Ctrl+0** 恢复至 80%。需要桌面入口时，为新版 exe 创建快捷方式，原安装版快捷方式仍指向旧版。
 
