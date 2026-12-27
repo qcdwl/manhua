@@ -12,7 +12,7 @@
 
 <a href="https://downloads.xylos.cn/downloads/Ouyang-Manhua-Setup-1.3.3.exe"><img src="https://img.shields.io/badge/下载_Windows_版-6366F1?style=for-the-badge&amp;logo=windows&amp;logoColor=white" alt="下载 Windows 版"></a>
 &nbsp;
-<a href="https://ncng8szhbogw.feishu.cn/wiki/Ck26wD5qvixxprkJyaqc85wDnwc?from=from_copylink"><img src="https://img.shields.io/badge/查看完整教程-202535?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="查看完整教程"></a>
+<a href="https://jcne2oly6lma.feishu.cn/wiki/FETUwMcJeiLsaDkRMQIc9Jainnf?from=from_copylink"><img src="https://img.shields.io/badge/查看完整教程-202535?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="查看完整教程"></a>
 
 Windows 10 / 11（64 位） · v1.3.3 · 需要联网
 
@@ -90,7 +90,7 @@ v1.3.3：优化软件细节，提升系统稳定性。默认以 **80%** 显示�
 
 导出后，可以使用剪映继续制作视频，再按相应平台的要求发布、回填作品。剪辑和平台发布是工作台之外的后续步骤。
 
-📖 **[查看完整图文教程](https://ncng8szhbogw.feishu.cn/wiki/Ck26wD5qvixxprkJyaqc85wDnwc?from=from_copylink)**  
+📖 **[查看完整图文教程](https://jcne2oly6lma.feishu.cn/wiki/FETUwMcJeiLsaDkRMQIc9Jainnf?from=from_copylink)**  
 📝 [查看快速上手说明](docs/quick-start.md)
 
 ## ❓ 常见问题
