@@ -1,6 +1,6 @@
 # 欧阳漫画 · 快速上手
 
-[返回项目首页](../README.md) · [完整图文教程](https://ncng8szhbogw.feishu.cn/wiki/Ck26wD5qvixxprkJyaqc85wDnwc?from=from_copylink)
+[返回项目首页](../README.md) · [完整图文教程](https://jcne2oly6lma.feishu.cn/wiki/FETUwMcJeiLsaDkRMQIc9Jainnf?from=from_copylink)
 
 ## 1. 下载并登录
 
