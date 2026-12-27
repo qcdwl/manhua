@@ -7,36 +7,36 @@
 | 项目 | 内容 |
 | --- | --- |
 | 软件名称 | 欧阳漫画 |
-| 当前版本 | v1.3.3 |
+| 当前版本 | v1.3.4 |
 | 适用系统 | Windows 10 / 11（64 位） |
 | 项目维护账号 | [qcdwl](https://github.com/qcdwl) |
 | 客服微信 | `mechodd` |
 | 主下载站 | [downloads.xylos.cn](https://downloads.xylos.cn) |
-| 版本发布页 | [GitHub Releases](https://github.com/qcdwl/manhua/releases/tag/v1.3.3) |
+| 版本发布页 | [GitHub Releases](https://github.com/qcdwl/manhua/releases) |
 
 ## 下载与安装
 
-- 安装版：下载 `Ouyang-Manhua-Setup-1.3.3.exe`，双击文件，按安装向导提示操作。
-- 免安装版：下载 `Ouyang-Manhua-1.3.3-Portable.zip`，完整解压后运行文件夹中的 `欧阳漫画.exe`，保留同目录的其他文件。
+- 安装版：下载 `Ouyang-Manhua-Setup-1.3.4.exe`，双击文件，按安装向导提示操作。
+- 免安装版：下载 `Ouyang-Manhua-1.3.4-Portable.zip`，完整解压后运行文件夹中的 `欧阳漫画.exe`，保留同目录的其他文件。
 - 两种版本均需要联网。打开后注册或登录，按教程配置所需接口与模型。
 - 更新时先退出正在运行的软件，再安装新版或解压新版文件夹。
 
 ## 文件信息与校验
 
-[下载 SHA256SUMS.txt](downloads/v1.3.3/SHA256SUMS.txt) · [查看版本文件清单](downloads/v1.3.3/release-manifest.json)。
+[下载 SHA256SUMS.txt](downloads/v1.3.4/SHA256SUMS.txt) · [查看版本文件清单](downloads/v1.3.4/release-manifest.json)。
 
 | 文件 | 大小（字节） | SHA-256 |
 | --- | ---: | --- |
-| `Ouyang-Manhua-1.3.3-Portable.zip` | 162499683 | `e744720679a3896626c37598eda72969718b6d28eadc06d3cce43308c83d208e` |
-| `Ouyang-Manhua-Setup-1.3.3.exe` | 121537443 | `7a0edce2c1e62f8e4b70985037fdca7a90bb795b6e0efb319ce4e08263853378` |
+| `Ouyang-Manhua-1.3.4-Portable.zip` | 162585504 | `d5a34871417b4abf08c800a318867c187769be1defc15e3e8ed5d76e7042c49a` |
+| `Ouyang-Manhua-Setup-1.3.4.exe` | 121621697 | `781621155c1866e6a270fe4c8590ed9e7c9564531bdb77da247eae92257af6cc` |
 
 需要核对下载文件时，可在 PowerShell 中使用：
 
 ```powershell
-Get-FileHash -LiteralPath '.\Ouyang-Manhua-Setup-1.3.3.exe' -Algorithm SHA256
+Get-FileHash -LiteralPath '.\Ouyang-Manhua-Setup-1.3.4.exe' -Algorithm SHA256
 ```
 
-使用免安装版时，将上述文件名换成 ZIP 文件名，与对应的 SHA-256 比较。校验值对应 GitHub v1.3.3 发布附件，用于核对文件一致性。
+使用免安装版时，将上述文件名换成 ZIP 文件名，与对应的 SHA-256 比较。校验值对应主下载站的 v1.3.4 文件，用于核对文件一致性。
 
 ## 客户端源码与构建记录
 
