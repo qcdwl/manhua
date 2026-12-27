@@ -10,11 +10,11 @@
 
 角色推理 · 分镜导入 · AI 润色 · 提示词前后缀 · 生图 · 检查导出
 
-<a href="https://downloads.xylos.cn/downloads/Ouyang-Manhua-Setup-1.3.3.exe"><img src="https://img.shields.io/badge/下载_Windows_版-6366F1?style=for-the-badge&amp;logo=windows&amp;logoColor=white" alt="下载 Windows 版"></a>
+<a href="https://downloads.xylos.cn/downloads/Ouyang-Manhua-Setup-1.3.4.exe"><img src="https://img.shields.io/badge/下载_Windows_版-6366F1?style=for-the-badge&amp;logo=windows&amp;logoColor=white" alt="下载 Windows 版"></a>
 &nbsp;
 <a href="https://jcne2oly6lma.feishu.cn/wiki/FETUwMcJeiLsaDkRMQIc9Jainnf?from=from_copylink"><img src="https://img.shields.io/badge/查看完整教程-202535?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="查看完整教程"></a>
 
-Windows 10 / 11（64 位） · v1.3.3 · 需要联网
+Windows 10 / 11（64 位） · v1.3.4 · 需要联网
 
 [下载与安装](#-下载与安装) · [主要功能](#-主要功能) · [快速开始](#-快速开始) · [常见问题](#-常见问题)
 
@@ -67,19 +67,19 @@ Windows 10 / 11（64 位） · v1.3.3 · 需要联网
 
 | 系统 | 版本 | 下载入口 |
 | --- | --- | --- |
-| Windows 10 / 11（64 位） | 安装版 | **[下载 Windows 安装包](https://downloads.xylos.cn/downloads/Ouyang-Manhua-Setup-1.3.3.exe)** |
-| Windows 10 / 11（64 位） | 免安装版 | **[下载 Windows 免安装包](https://downloads.xylos.cn/downloads/Ouyang-Manhua-1.3.3-Portable.zip)** |
+| Windows 10 / 11（64 位） | 安装版 | **[下载 Windows 安装包](https://downloads.xylos.cn/downloads/Ouyang-Manhua-Setup-1.3.4.exe)** |
+| Windows 10 / 11（64 位） | 免安装版 | **[下载 Windows 免安装包](https://downloads.xylos.cn/downloads/Ouyang-Manhua-1.3.4-Portable.zip)** |
 
-主下载入口使用独立服务器，无需登录网盘。无法下载时可使用 GitHub 备用入口：[安装版](https://github.com/qcdwl/manhua/releases/download/v1.3.3/Ouyang-Manhua-Setup-1.3.3.exe) · [免安装版](https://github.com/qcdwl/manhua/releases/download/v1.3.3/Ouyang-Manhua-1.3.3-Portable.zip)。
+主下载入口使用独立服务器，无需登录网盘。如需旧版，可使用 GitHub 的 v1.3.3 下载入口：[安装版](https://github.com/qcdwl/manhua/releases/download/v1.3.3/Ouyang-Manhua-Setup-1.3.3.exe) · [免安装版](https://github.com/qcdwl/manhua/releases/download/v1.3.3/Ouyang-Manhua-1.3.3-Portable.zip)。
 
-v1.3.3：优化软件细节，提升系统稳定性。默认以 **80%** 显示页面，按 **Ctrl+0** 恢复默认缩放。
+v1.3.4：顶部提供教程、网页版与全屏提示。默认以 **80%** 显示页面，按 **Ctrl+0** 恢复默认缩放。
 
 1. 完全退出正在运行的软件。
 2. 安装版：双击安装包，按安装向导提示操作，完成后打开 **欧阳漫画**。
 3. 免安装版：将 ZIP **完整解压**到固定文件夹，运行其中的 **欧阳漫画.exe**，保留同目录的全部文件。
 4. 注册或登录账号，按教程完成 API 配置后开始制作。
 
-版本与文件信息：[发布记录](https://github.com/qcdwl/manhua/releases) · [软件信息](SECURITY.md) · [SHA-256 校验文件](downloads/v1.3.3/SHA256SUMS.txt) · [文件清单](downloads/v1.3.3/release-manifest.json)。GitHub 自动提供的 `Source code` 压缩包不包含可运行软件。
+版本与文件信息：[发布记录](https://github.com/qcdwl/manhua/releases) · [软件信息](SECURITY.md) · [SHA-256 校验文件](downloads/v1.3.4/SHA256SUMS.txt) · [文件清单](downloads/v1.3.4/release-manifest.json)。GitHub 自动提供的 `Source code` 压缩包不包含可运行软件。
 
 ## 🚀 快速开始
 
@@ -115,7 +115,7 @@ v1.3.3：优化软件细节，提升系统稳定性。默认以 **80%** 显示�
 
 ### 下载慢、链接打不开怎么办？
 
-可前往 [v1.3.3 发布页](https://github.com/qcdwl/manhua/releases/tag/v1.3.3) 选择安装版或免安装版。需要帮助时，可联系客服微信 `mechodd`。
+如需旧版，可前往 [v1.3.3 发布页](https://github.com/qcdwl/manhua/releases/tag/v1.3.3) 选择安装版或免安装版。需要帮助时，可联系客服微信 `mechodd`。
 
 ### 页面空白、连接失败或生成失败怎么办？
 
